@@ -1,4 +1,8 @@
-
+[Home](https://github.com/nashkw/nashbot/wiki)
 ## [Cogs](https://github.com/nashkw/nashbot/wiki/Cogs)
 ### [Core Cog](https://github.com/nashkw/nashbot/wiki/Core-Cog)
 ### [Debug Cog](https://github.com/nashkw/nashbot/wiki/Debug-Cog)
+### [Fun Cog](https://github.com/nashkw/nashbot/wiki/Fun-Cog)
+### [Misc Cog](https://github.com/nashkw/nashbot/wiki/Misc-Cog)
+### [Music Cog](https://github.com/nashkw/nashbot/wiki/Music-Cog)
+### [Reminder Cog](https://github.com/nashkw/nashbot/wiki/Reminder-Cog)
