@@ -11,7 +11,7 @@
 * [humanize](https://python-humanize.readthedocs.io/en/latest/)　(used for parsing natural language time parameters)
 * [motor](https://motor.readthedocs.io/en/stable/index.html)　(used for mongodb database operations)
 * [pathlib](https://docs.python.org/3/library/pathlib.html#module-pathlib)　(used for path operations)
-* [pymongo](https://pymongo.readthedocs.io/en/stable/)　(used for database list sorting)
+* [pymongo](https://pymongo.readthedocs.io/en/stable/)　(used for sorting within mongodb database operations)
 * [table2ascii](https://table2ascii.readthedocs.io/en/latest/)　(used for embed table formatting)
 * [youtube-dl](https://github.com/ytdl-org/youtube-dl#embedding-youtube-dl)　(used for retrieving music from youtube pages)
 
