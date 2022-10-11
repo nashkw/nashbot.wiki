@@ -1,6 +1,6 @@
 ## overview
 
-the debug cog contains commands used during development, such as shortcutting quiz results or testing emoji unicode conversion.
+the debug cog contains commands used during development, such as shortcutting quiz results or testing emoji unicode conversion
 
 　
 ## commands
