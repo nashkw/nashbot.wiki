@@ -1,5 +1,7 @@
-# [nashbot™](https://github.com/nashkw/nashbot/wiki/nashbot%E2%84%A2)
-## [Cogs](https://github.com/nashkw/nashbot/wiki/Cogs)
+# nashbot™ wiki
+### [Home](https://github.com/nashkw/nashbot/wiki)
+### [Terminology](https://github.com/nashkw/nashbot/wiki/Terminology)
+## Cogs:
 * ### [Core Cog](https://github.com/nashkw/nashbot/wiki/Core-Cog)
 * ### [Debug Cog](https://github.com/nashkw/nashbot/wiki/Debug-Cog)
 * ### [Fun Cog](https://github.com/nashkw/nashbot/wiki/Fun-Cog)
