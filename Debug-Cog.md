@@ -16,8 +16,8 @@ the debug cog contains commands used during development, such as shortcutting qu
 * _(nash-only)_ `dlpurge` : purge the music downloads folder of all files
 * _(nash-only)_ `quizresult` : view a result of a nashbot™ quiz
 * _(nash-only)_ `quizresults` : list all possible results of a nashbot™ quiz
-　
 
+　
 ## other code
 * `test_eset()` : attempt to add all emojis in a set to embeds as reactions
 
