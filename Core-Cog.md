@@ -20,8 +20,10 @@ the core cog contains commands core to nashbot™ functionality, such as shuttin
 　
 
 ## other code
+* `error_handling()` : error handling specific to the core cog
 * `safe_shutdown()` : called during shutdown/restart sequences to stop ongoing processes
 * `deactivate_embeds()` : deactivates all active embeds
+* `error_handling()` : error handling specific to the core cog
 * `CustomHelp` : custom help command class containing custom help message formatting
 > * `page_tables()` : returns formatted lists of all commands in a cog
 > * `num_cmds()` : returns a description of how many commands there are in a cog
