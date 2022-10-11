@@ -1,6 +1,6 @@
 ## overview
 
-the core cog contains commands core to nashbot™ functionality, such as shutting down or restarting the bot. 
+the core cog contains commands core to nashbot™ functionality, such as shutting down or restarting the bot
 
 　
 ## commands
