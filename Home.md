@@ -1,1 +1,1 @@
-welcome to the nashbot™ wiki :)
+welcome to the nashbot™ wiki　:)
