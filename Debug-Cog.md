@@ -2,6 +2,8 @@
 
 the debug cog contains commands used during development, such as shortcutting quiz results or testing emoji unicode conversion
 
+it can be found in debug.py within the cogs folder
+
 　
 ## commands
 
