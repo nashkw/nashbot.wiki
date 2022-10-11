@@ -22,7 +22,6 @@ it can be found in core.py within the cogs folder
 　
 
 ## other code
-* `error_handling()` : error handling specific to the core cog
 * `safe_shutdown()` : called during shutdown/restart sequences to stop ongoing processes
 * `deactivate_embeds()` : deactivates all active embeds
 * `error_handling()` : error handling specific to the core cog
