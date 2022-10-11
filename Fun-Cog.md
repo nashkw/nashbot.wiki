@@ -2,6 +2,8 @@
 
 the fun cog contains commands meant for shits and giggles, such as knock knock jokes or personality quizzes
 
+it can be found in fun.py within the cogs folder
+
 　
 ## commands
 
