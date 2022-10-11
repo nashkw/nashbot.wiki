@@ -20,5 +20,6 @@ the debug cog contains commands used during development, such as shortcutting qu
 　
 ## other code
 * `test_eset()` : attempt to add all emojis in a set to embeds as reactions
+* `error_handling()` : error handling specific to the debug cog
 
 　
