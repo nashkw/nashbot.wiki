@@ -10,11 +10,11 @@
 * ### [Music Cog](https://github.com/nashkw/nashbot/wiki/Music-Cog)
 * ### [Reminder Cog](https://github.com/nashkw/nashbot/wiki/Reminder-Cog)
 ## Supporting Code:
-* ### Custom Errors
-* ### Database
-* ### Embed Menus
-* ### Quotes
-* ### Read Functions
-* ### Supporting Functions
-* ### Supporting Variables
-* ### Other Project Files
+* ### [Custom Errors](https://github.com/nashkw/nashbot/wiki/Custom-Errors)
+* ### [Database](https://github.com/nashkw/nashbot/wiki/Database)
+* ### [Embed Menus](https://github.com/nashkw/nashbot/wiki/Embed-Menus)
+* ### [Quotes](https://github.com/nashkw/nashbot/wiki/Quotes)
+* ### [Read Functions](https://github.com/nashkw/nashbot/wiki/Read-Functions)
+* ### [Supporting Functions](https://github.com/nashkw/nashbot/wiki/Supporting-Functions)
+* ### [Supporting Variables](https://github.com/nashkw/nashbot/wiki/Supporting-Variables)
+* ### [Other Project Files](https://github.com/nashkw/nashbot/wiki/Other-Project-Files)
