@@ -1,19 +1,19 @@
 ## documentation and repos
 * [asyncio queue](https://docs.python.org/3/library/asyncio-queue.html)　(used for music queues)
+* [emoji](https://pypi.org/project/emoji/)　(used for discord shorthand to unicode conversion)
 * [eyed3](https://eyed3.readthedocs.io/en/latest/index.html)　(used for editing audio file metadata)
 * [datetime](https://docs.python.org/3/library/datetime.html)　(used for time operations in the reminder cog)
 * [dateutil](https://dateutil.readthedocs.io/en/stable/)　(used for time parsing in the reminder cog)
 * [discord api](https://discordpy.readthedocs.io/en/latest/api.html)　(used throughout entire project)
 * [discord-ext-menus](https://github.com/Rapptz/discord-ext-menus#readme)　(used for creating embed menus)
+* [dotenv](https://github.com/motdotla/dotenv#readme)　(used for loading secret variables)
 * [dpytools](https://github.com/chrisdewa/dpytools#readme)　(used for parsing time parameters in the reminder cog)
 * [humanize](https://python-humanize.readthedocs.io/en/latest/)　(used for parsing natural language time parameters)
 * [motor](https://motor.readthedocs.io/en/stable/index.html)　(used for mongodb database operations)
 * [pathlib](https://docs.python.org/3/library/pathlib.html#module-pathlib)　(used for path operations)
+* [pymongo](https://pymongo.readthedocs.io/en/stable/)　(used for database list sorting)
+* [table2ascii](https://table2ascii.readthedocs.io/en/latest/)　(used for embed table formatting)
 * [youtube-dl](https://github.com/ytdl-org/youtube-dl#embedding-youtube-dl)　(used for retrieving music from youtube pages)
-* emoji　(used)
-* pymongo　(used)
-* python-dotenv　(used)
-* table2ascii　(used)
 
 ## inspiration and guides
 * [example music bot](https://gist.github.com/EvieePy/ab667b74e9758433b3eb806c53a19f34)
