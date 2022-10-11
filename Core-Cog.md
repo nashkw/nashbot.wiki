@@ -2,6 +2,8 @@
 
 the core cog contains commands core to nashbot™ functionality, such as shutting down or restarting the bot
 
+it can be found in core.py within the cogs folder
+
 　
 ## commands
 
