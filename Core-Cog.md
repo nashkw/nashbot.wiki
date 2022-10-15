@@ -26,11 +26,11 @@ it can be found in core.py within the cogs folder
 * `deactivate_embeds()` : deactivates all active embeds
 * `error_handling()` : error handling specific to the core cog
 * `CustomHelp` : custom help command class containing custom help message formatting
-> * `page_tables()` : returns formatted lists of all commands in a cog
-> * `num_cmds()` : returns a description of how many commands there are in a cog
-> * `send_bot_help()` : the help command when called without parameters
-> * `send_cog_help()` : the help command when called on a cog
-> * `send_command_help()` : the help command when called on a single command
-> * `send_error_message()` : the help command when called with invalid parameters
+  * `page_tables()` : returns formatted lists of all commands in a cog
+  * `num_cmds()` : returns a description of how many commands there are in a cog
+  * `send_bot_help()` : the help command when called without parameters
+  * `send_cog_help()` : the help command when called on a cog
+  * `send_command_help()` : the help command when called on a single command
+  * `send_error_message()` : the help command when called with invalid parameters
 
 　
