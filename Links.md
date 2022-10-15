@@ -15,6 +15,7 @@
 * [table2ascii](https://table2ascii.readthedocs.io/en/latest/)　(used for embed table formatting)
 * [youtube-dl](https://github.com/ytdl-org/youtube-dl#embedding-youtube-dl)　(used for retrieving music from youtube pages)
 
+　
 ## inspiration and guides
 * [example music bot](https://gist.github.com/EvieePy/ab667b74e9758433b3eb806c53a19f34)
 * [example reminder bot](https://github.com/chrisdewa/disbots/tree/main/examples/reminder_bot#readme)
@@ -24,7 +25,10 @@
 * [guide to upgrading bots to use application commands](https://discord.com/developers/docs/tutorials/upgrading-to-application-commands)
 * [guide to using motor with asyncio](https://motor.readthedocs.io/en/stable/tutorial-asyncio.html)
 
+　
 ## nash-only links
 * [bot-testing discord server](https://discord.com/channels/986271358289838100/1000817183108104232)
 * [discord developer portal](https://discord.com/developers/applications/985864214260371476/information)
 * [mongodb cluster](https://cloud.mongodb.com/v2/62ebb0dcec4e3902386e8d18#clusters/detail/nashbot)
+
+　
